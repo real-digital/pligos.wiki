@@ -6,7 +6,9 @@
 
 ## Deployment
  - deploy a pligos configuration to kubernetes
-   - this will make `helm upgrade` or `helm install` obsolete. 
+   - this will make `helm upgrade` or `helm install` obsolete.
+ - flavor versioning
+   - this would allow operators to choose, on their own time, when they want to update to a newer flavor version
  - add 'friend' / dependency management
    - other than helm, pligos will be able to differentiate between local and global dependencies. A local dependency instance is consumed by a single service instance (for instance a MySQL database), while a global dependency is potentially used by all services (for instance identity provider)
     - the plan is to write the dependency structure to the file system using helm charts and deploy from the root chart
