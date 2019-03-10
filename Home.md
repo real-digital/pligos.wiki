@@ -1,1 +1,1 @@
-Welcome to the Pligos wiki!
+Welcome to Pligos wiki!
