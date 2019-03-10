@@ -1,1 +1,1 @@
-Welcome to the cloud-tools wiki!
+Welcome to the Pligos wiki!
