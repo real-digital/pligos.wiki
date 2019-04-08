@@ -4,6 +4,8 @@ Right now the output of Pligos is a Helm Chart, I am suggesting instead to make 
 helm create myservice // creata new Helm chart 'myservice'
 helm pligos --init types.yaml // this initiates the pligos.yaml and generates default configuration based on the types.yaml
 ```
+Pligos init kind of 'morphs' a helm chart to a pligos capable one. It not only generates the `pligos.yaml`, but also adds the `values.yaml` and `templates/` directory to the .gitignore.
+
 Therefore, the `/pligos` directory would disappear completely and we would reduce the configuration files to just one: a `pligos.yaml`. In this file we only define the contexts. The `configs`, `secrets`, `deployment` and `chartDependencies` keys would disappear completely. When we then run, for instance `helm pligos dev`, to 'switch' to the dev context, pligos does the following:
 
  1. read the flavor
