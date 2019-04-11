@@ -22,6 +22,6 @@ In order to solve the problem of helm generated artifacts, such as `requirements
 2. call the user provided command, such as `dep up --skip-refresh` on the generated chart after writing it to disk
 3. load the chart after calling the command into memory. We now have two charts in memory: (a) pre-command call and (b) post-command call
 4. compare (a) and (b)
-5. write the difference into a directory `pligos/.helm-artifacts/context`, such that we would end up with a file `pligos/.helm-artifacts/context/requirements.lock` 
+5. write the difference into a directory `pligos/.helm-artifacts/context`, such that we would end up with a file `pligos/.helm-artifacts/dev/requirements.lock` 
 
 on subsequent runs, pligos picks up those artifacts prior to calling the command and copy it into the generated chart. I would further suggest to make the `chartDependencies` key context specific as this would now be fully supported by this approach. 
