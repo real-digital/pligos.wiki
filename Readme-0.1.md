@@ -20,7 +20,7 @@ When analyzing the properties of one infrastructure instance, we can identify a 
 
 As some of those properties differ based on the context of execution (development, CI, staging, production), Pligos allows the user to define these properties context-aware. To achieve this, Pligos leverages the configuration strategy of kubectl (the kubernetes client command). As an example, the user may configure a command for each environment:
 
-``
+```
 commands:
   - name: watch
     type: script
@@ -28,17 +28,17 @@ commands:
   - name: binary
     type: executable
     command: ["/tokend"]
-``
+```
 
 When the user, later on, configures each context, the commands can be assigned:
 
-``
+```
 contexts:
   - name: prod
 	command: binary
   - name: dev
 	command: watch
-``
+```
 
 In the same way, each of the above-described properties can be assigned to a context. 
 
